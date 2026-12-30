@@ -1,5 +1,4 @@
-# Phase-dependent gut microbiota effects on growth and adiposity in lambs revealed by integrative multi-omics and fecal microbiota transfer
-## Requirements  
+# Phase-dependent host–microbiota changes accompany the shift from growth to fat deposition in lambs
 - R ≥ 4.0.0  
 - Packages: `DESeq2`, `phyloseq`, `tidyverse`, 'DirichletMultinomial', 'mixOmics' (see `install_packages.R`).
   
